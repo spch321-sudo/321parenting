@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-<head><script>(function(){try{var q=location.search,m=q.match(/[?&]join=([A-Za-z0-9]{6})/);if(m){sessionStorage.setItem('cr_j',JSON.stringify({j:m[1],s:/[?&]screen=1/.test(q)?1:0,t:Date.now()}));}else{var o=JSON.parse(sessionStorage.getItem('cr_j')||'null');if(o&&Date.now()-o.t<20000){history.replaceState(null,'',location.pathname+'?join='+o.j+(o.s?'&screen=1':'')+location.hash);}}if(/[?&]screen=1/.test(location.search))window.CR_SCREEN=true;}catch(e){}})();</script>
+<head>
+<script>/* xc321-native：裝置語音，中文優先曉辰 */(function(){try{var ss=window.speechSynthesis;if(!ss||ss.__xc)return;var sp=ss.speak.bind(ss);ss.__xc=1;ss.speak=function(u){try{if(u&&!u.voice&&/^zh/i.test(u.lang||'')){var vs=ss.getVoices()||[];for(var i=0;i<vs.length;i++){if(/曉辰|晓辰|Xiaochen/i.test(vs[i].name||'')){u.voice=vs[i];u.lang=vs[i].lang||u.lang;break;}}}}catch(e){}return sp(u);};}catch(e){}})();</script>
+<script>(function(){try{var q=location.search,m=q.match(/[?&]join=([A-Za-z0-9]{6})/);if(m){sessionStorage.setItem('cr_j',JSON.stringify({j:m[1],s:/[?&]screen=1/.test(q)?1:0,t:Date.now()}));}else{var o=JSON.parse(sessionStorage.getItem('cr_j')||'null');if(o&&Date.now()-o.t<20000){history.replaceState(null,'',location.pathname+'?join='+o.j+(o.s?'&screen=1':'')+location.hash);}}if(/[?&]screen=1/.test(location.search))window.CR_SCREEN=true;}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#5B8A6F" media="(prefers-color-scheme: light)">
@@ -1755,8 +1757,8 @@ window.GXA_CFG = {
 <script src="xzm.js?v=xzm1103"></script>
 <script>try{XZM.install(XZM.preset.gx());}catch(e){}</script>
 <script src="coread.js?v=4"></script>
-<script>var APPVER="v6-up1103-xz1103-xzm1103-rf1105-st1205-pn1220-gn1220bc-bg1221h-sp1222-pn1222";window.UPD321_VER=APPVER;window.UPD321_PFX=["par321-", "sap-cache-v5-gx1103"];</script>
-<script src="upd321.js?v=v6-up1103-xz1103-xzm1103-rf1105-st1205-pn1220-gn1220bc-bg1221h-sp1222-pn1222"></script>
+<script>var APPVER="v6-up1103-xz1103-xzm1103-rf1105-st1205-pn1220-gn1220bc-bg1221h-sp1222-pn1222-xc1224";window.UPD321_VER=APPVER;window.UPD321_PFX=["par321-", "sap-cache-v5-gx1103"];</script>
+<script src="upd321.js?v=v6-up1103-xz1103-xzm1103-rf1105-st1205-pn1220-gn1220bc-bg1221h-sp1222-pn1222-xc1224"></script>
 <script>try{UPD321.mount(document.querySelector("#settings-mask .sheet"),document.getElementById("set-close"));}catch(e){}</script>
 <script src="bgm321.js?v=bg1221h"></script>
 </body>
